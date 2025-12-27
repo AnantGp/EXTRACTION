@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Secrets / local env vars
+.env
+.env.*
+
+# Optional: local virtual environments
+.venv/
+venv/
+
+# Optional: notebook checkpoints
+.ipynb_checkpoints/
